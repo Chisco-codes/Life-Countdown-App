@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Life in Weeks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <header>
+      <h1>Life in Weeks</h1>
+      <p class="subtitle">A brutal reminder that time is limited.</p>
+    </header>
+
+    <section class="input-section">
+      <label for="birthdate">Your birth date</label>
+      <input type="date" id="birthdate">
+      <button id="startBtn">Visualize My Life</button>
+    </section>
+
+    <section class="result hidden">
+      <div class="toggle">
+        <button data-unit="years" class="active">Years</button>
+        <button data-unit="months">Months</button>
+        <button data-unit="weeks">Weeks</button>
+      </div>
+
+      <div class="stats">
+        <h2 id="timeLived">—</h2>
+        <p id="timeLeft">—</p>
+      </div>
+
+      <div class="progress-container">
+        <div class="progress-bar">
+          <div class="progress-fill"></div>
+        </div>
+        <p class="percentage">—</p>
+      </div>
+
+      <blockquote id="quote"></blockquote>
+    </section>
+
+    <footer>
+      <button id="themeToggle">🌙</button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
